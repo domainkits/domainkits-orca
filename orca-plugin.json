@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "declarative",
+  "id": "domainkits",
+  "name": "DomainKits",
+  "version": "1.0.0",
+  "description": "Domain data for your coding agents: search newly registered, expired and for-sale domains, check availability and prices, and look up WHOIS and DNS.",
+  "author": {
+    "name": "DomainKits",
+    "url": "https://domainkits.com"
+  },
+  "repository": "https://github.com/domainkits/domainkits-orca",
+  "homepage": "https://domainkits.com/mcp",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "engines": {
+    "orca": ">=1.4.276"
+  },
+  "contributes": {
+    "mcpServers": [
+      {
+        "name": "domainkits",
+        "url": "https://api.domainkits.com/v1/mcp"
+      }
+    ]
+  }
+}
